@@ -3,7 +3,7 @@
 <p align="center">在 Windows 電腦上找劇、接著看、下載與合併。介面預設繁體。</p>
 
 <p align="center">
-  <img alt="目前正式版 4.9" src="https://img.shields.io/badge/正式版-4.9-8b3a3a?style=flat-square">
+  <img alt="目前正式版 5.0" src="https://img.shields.io/badge/正式版-5.0-8b3a3a?style=flat-square">
   <img alt="說明與介面使用繁體中文" src="https://img.shields.io/badge/文案-繁體中文-555555?style=flat-square">
   <img alt="Windows x64 安裝版" src="https://img.shields.io/badge/Windows-x64-55746b?style=flat-square">
   <img alt="GPL-3.0 授權" src="https://img.shields.io/badge/license-GPL--3.0-555555?style=flat-square">
@@ -19,15 +19,15 @@
 
 ## 下載與安裝
 
-**安裝版（建議）**：[hongguo-downloader-4.9-win-x64-setup.exe](https://github.com/Tanney-for/drama-hub-win/releases/download/v4.9/hongguo-downloader-4.9-win-x64-setup.exe)
+**安裝版（建議）**：[hongguo-downloader-5.0-win-x64-setup.exe](https://github.com/Tanney-for/drama-hub-win/releases/download/v5.0/hongguo-downloader-5.0-win-x64-setup.exe)
 
 依畫面安裝。預設目錄是 `C:\hongguo`，安裝時可以改。完成後從桌面或開始功能表的「紅果短劇」捷徑啟動。
 
-**便攜版**：[hongguo-downloader-4.9-win-x64.zip](https://github.com/Tanney-for/drama-hub-win/releases/download/v4.9/hongguo-downloader-4.9-win-x64.zip)
+**便攜版**：[hongguo-downloader-5.0-win-x64.zip](https://github.com/Tanney-for/drama-hub-win/releases/download/v5.0/hongguo-downloader-5.0-win-x64.zip)
 
 解壓後直接執行裡面的程式，不必安裝。便攜版**不能**用應用內更新；要換新版時，先退出舊程式，再解壓新的 ZIP 並執行新檔。若之後改走安裝版，請先退出便攜版，再執行 Setup，並從安裝程式建立的捷徑啟動。
 
-- 安裝檔未簽章。請只從本倉庫的 [4.9 正式版](https://github.com/Tanney-for/drama-hub-win/releases/tag/v4.9) 下載，並對照該頁的 SHA256。
+- 安裝檔未簽章。請只從本倉庫的 [5.0 正式版](https://github.com/Tanney-for/drama-hub-win/releases/tag/v5.0) 下載，並對照該頁的 SHA256。
 - 先退出正在執行的舊程式再安裝。設定、觀看紀錄與已下載的影片會留在原來的資料目錄。
 - 下載與安裝都要自己確認。
 
@@ -44,7 +44,7 @@
 在 PowerShell：
 
 ```powershell
-Get-FileHash -Algorithm SHA256 .\hongguo-downloader-4.9-win-x64-setup.exe
+Get-FileHash -Algorithm SHA256 .\hongguo-downloader-5.0-win-x64-setup.exe
 ```
 
 把顯示的雜湊值（不分大小寫）對照發行頁上的 SHA256。不一致就不要執行，改從本倉庫重新下載。
@@ -53,7 +53,7 @@ Get-FileHash -Algorithm SHA256 .\hongguo-downloader-4.9-win-x64-setup.exe
 
 ### 為什麼 Windows 說「已保護你的電腦」，或出現 SmartScreen 警告？
 
-安裝檔未簽章。若你是從本倉庫的 4.9 正式版下載，並已對照 SHA256，可在警告畫面選擇「其他資訊」，再選「仍要執行」。這不能代替核對雜湊值。
+安裝檔未簽章。若你是從本倉庫的 5.0 正式版下載，並已對照 SHA256，可在警告畫面選擇「其他資訊」，再選「仍要執行」。這不能代替核對雜湊值。
 
 ### 影片與設定放在哪裡？
 
@@ -67,17 +67,12 @@ Get-FileHash -Algorithm SHA256 .\hongguo-downloader-4.9-win-x64-setup.exe
 
 片源由來源服務決定。鎖定集保持鎖定，這個程式不提供解鎖。在線播放看實際畫面。不保證每一集都有相同的清晰度。
 
-## 4.9 更新摘要
+## 5.0 更新摘要
 
-- 河馬新增分類：真人劇／漫劇／仿真人動漫
-- 河馬新增排行榜與 20 個熱門題材標籤
-- 河馬切集更快，載入提示更清楚
-- 優化海報讀取，首頁海報更快更穩
-- 紅果「搶先上線日」更名為「預告新劇」
-- 河馬四榜每頁與紅果一致並加名次角標
-- 紅果金銀銅名次
-- 河馬彈幕自動預取
-- 開著防護軟體時海報與榜單載入大幅加快
-- 紅果在線播放改走新介面
+- 修復在線播放錯誤及分集抓取
+- 紅果分集抓取改走 App 目錄並自動備援
+- 修復部分紅果短劇無法載入分集
+- 修復紅果在線播放錯誤
+- 被拒劇目首次載入約 6.5 秒→約 3.8 秒
 
-4.9 正式版，內部版本 4.9.0，發行標籤 `v4.9`。畫質設定維持不變。本程式以 GPL-3.0 授權；安裝檔裡沒有劇集影片。
+5.0 正式版，內部版本 5.0.0，發行標籤 `v5.0`。畫質設定維持不變。本程式以 GPL-3.0 授權；安裝檔裡沒有劇集影片。
