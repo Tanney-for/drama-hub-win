@@ -3,7 +3,8 @@
 <p align="center">在 Windows 電腦上找劇、接著看、下載與合併。介面預設繁體。</p>
 
 <p align="center">
-  <img alt="目前正式版 5.1.0" src="https://img.shields.io/badge/正式版-5.1.0-8b3a3a?style=flat-square">
+  <img alt="目前預發布 5.1.2" src="https://img.shields.io/badge/預發布-5.1.2-8b3a3a?style=flat-square">
+  <img alt="正式版 5.1.0 維持不動" src="https://img.shields.io/badge/正式版-5.1.0-555555?style=flat-square">
   <img alt="說明與介面使用繁體中文" src="https://img.shields.io/badge/文案-繁體中文-555555?style=flat-square">
   <img alt="Windows x64 安裝版" src="https://img.shields.io/badge/Windows-x64-55746b?style=flat-square">
   <img alt="GPL-3.0 授權" src="https://img.shields.io/badge/license-GPL--3.0-555555?style=flat-square">
@@ -19,15 +20,17 @@
 
 ## 下載與安裝
 
-**安裝版（建議）**：[hongguo-downloader-5.1.0-win-x64-setup.exe](https://github.com/Tanney-for/drama-hub-win/releases/download/v5.1.0/hongguo-downloader-5.1.0-win-x64-setup.exe)
+目前頁面提供 **5.1.2 預發布**。5.1.0 正式版維持不動，應用內更新不會提示本預發布。
+
+**安裝版（建議）**：[hongguo-downloader-5.1.2-win-x64-setup.exe](https://github.com/Tanney-for/drama-hub-win/releases/download/installer-5.1.2-traditional-pre/hongguo-downloader-5.1.2-win-x64-setup.exe)
 
 依畫面安裝。預設目錄是 `C:\hongguo`，安裝時可以改。完成後從桌面或開始功能表的「紅果短劇」捷徑啟動。
 
-**便攜版**：[hongguo-downloader-5.1.0-win-x64.zip](https://github.com/Tanney-for/drama-hub-win/releases/download/v5.1.0/hongguo-downloader-5.1.0-win-x64.zip)
+**便攜版**：[hongguo-downloader-5.1.2-win-x64.zip](https://github.com/Tanney-for/drama-hub-win/releases/download/installer-5.1.2-traditional-pre/hongguo-downloader-5.1.2-win-x64.zip)
 
 解壓後直接執行裡面的程式，不必安裝。便攜版**不能**用應用內更新；要換新版時，先退出舊程式，再解壓新的 ZIP 並執行新檔。若之後改走安裝版，請先退出便攜版，再執行 Setup，並從安裝程式建立的捷徑啟動。
 
-- 安裝檔未簽章。請只從本倉庫的 [5.1.0 正式版](https://github.com/Tanney-for/drama-hub-win/releases/tag/v5.1.0) 下載，並對照該頁的 SHA256。
+- 安裝檔未簽章。請只從本倉庫的 [5.1.2 預發布](https://github.com/Tanney-for/drama-hub-win/releases/tag/installer-5.1.2-traditional-pre) 下載，並對照該頁的 SHA256。需要正式版請改從 [5.1.0 正式版](https://github.com/Tanney-for/drama-hub-win/releases/tag/v5.1.0) 下載。
 - 先退出正在執行的舊程式再安裝。設定、觀看紀錄與已下載的影片會留在原來的資料目錄。
 - 下載與安裝都要自己確認。
 
@@ -35,7 +38,7 @@
 
 安裝版會檢查本倉庫標為最新的正式版。先讀 GitHub 的最新發行，讀不到時再讀發行頁的轉向。本倉庫暫時連不上時，會改查舊的公開發行倉庫。預發佈不會提示。
 
-出現新版本時，先由你決定是否下載；下載完成後，再決定何時重啟安裝。關閉提醒可繼續使用目前版本。便攜版請回到本頁手動下載。已安裝的 5.0 正式版會看到 5.1.0 更新。
+出現新版本時，先由你決定是否下載；下載完成後，再決定何時重啟安裝。關閉提醒可繼續使用目前版本。便攜版請回到本頁手動下載。已安裝的 5.0 正式版會看到 5.1.0 更新，不會看到 5.1.2 預發布。
 
 ## 核對 SHA256
 
@@ -44,7 +47,7 @@
 在 PowerShell：
 
 ```powershell
-Get-FileHash -Algorithm SHA256 .\hongguo-downloader-5.1.0-win-x64-setup.exe
+Get-FileHash -Algorithm SHA256 .\hongguo-downloader-5.1.2-win-x64-setup.exe
 ```
 
 把顯示的雜湊值（不分大小寫）對照發行頁上的 SHA256。不一致就不要執行，改從本倉庫重新下載。
@@ -53,7 +56,7 @@ Get-FileHash -Algorithm SHA256 .\hongguo-downloader-5.1.0-win-x64-setup.exe
 
 ### 為什麼 Windows 說「已保護你的電腦」，或出現 SmartScreen 警告？
 
-安裝檔未簽章。若你是從本倉庫的 5.1.0 正式版下載，並已對照 SHA256，可在警告畫面選擇「其他資訊」，再選「仍要執行」。這不能代替核對雜湊值。
+安裝檔未簽章。若你是從本倉庫的 5.1.2 預發布下載，並已對照 SHA256，可在警告畫面選擇「其他資訊」，再選「仍要執行」。這不能代替核對雜湊值。
 
 ### 影片與設定放在哪裡？
 
@@ -67,10 +70,9 @@ Get-FileHash -Algorithm SHA256 .\hongguo-downloader-5.1.0-win-x64-setup.exe
 
 片源由來源服務決定。鎖定集保持鎖定，這個程式不提供解鎖。在線播放看實際畫面。不保證每一集都有相同的清晰度。
 
-## 5.1.0 更新摘要
+## 5.1.2 更新摘要
 
-- 修正紅果無法播放
-- 新增播放來源
-- 修正部分圖片延遲
+- 播放來源的圖片修正
+- 修正短劇海報的閃爍
 
-5.1.0 正式版，內部版本 5.1.0，發行標籤 `v5.1.0`。畫質設定維持不變。本程式以 GPL-3.0 授權；安裝檔裡沒有劇集影片。
+5.1.2 預發布，內部版本 5.1.2，發行標籤 `installer-5.1.2-traditional-pre`。5.1.0 正式版維持不動。畫質設定維持不變。本程式以 GPL-3.0 授權；安裝檔裡沒有劇集影片。
