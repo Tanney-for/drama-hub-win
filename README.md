@@ -74,7 +74,5 @@ Get-FileHash -Algorithm SHA256 .\hongguo-downloader-5.1.2-win-x64-setup.exe
 
 - 播放來源的圖片修正
 - 修正短劇海報的閃爍
-- 分類選單不會被不完整快取清掉
-- 列表載入超時會自動再試，背景預取失敗不會誤報發證端離線
 
 5.1.2 預發布，內部版本 5.1.2，發行標籤 `installer-5.1.2-traditional-pre`。5.1.0 正式版維持不動。畫質設定維持不變。本程式以 GPL-3.0 授權；安裝檔裡沒有劇集影片。
